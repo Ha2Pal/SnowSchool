@@ -1,0 +1,79 @@
+@import 'tailwindcss';
+@import './components/school.css';
+@import './components/showroom.css';
+
+@theme {
+  --color-fischer: #ffd100;
+  --color-glacier: #00aeef;
+  --color-carbon: #09090b;
+}
+:root {
+  --bg-light: #ffffff;
+  --bg-surface: #f5f5f7;
+  --bg-dark: #0b0b0d;
+  --card-dark: #141418;
+  --accent-yellow: #ffe600;
+  --accent-cyan: #22d3ee;
+  --ink: #0b0b0d;
+  --muted: #52525b;
+  color-scheme: light;
+  --bg: #09090b;
+  --card: #121215;
+  --line: #2a2a2e;
+  --muted-on-dark: #b0b0b5;
+  --yellow: #ffd100;
+  --blue: #00aeef;
+  --accent: var(--yellow);
+  --display: 'Oswald Variable', 'Arial Narrow', sans-serif;
+  --body: 'Manrope Variable', Arial, sans-serif;
+  --mono: 'Courier New', monospace;
+  font-family: var(--body);
+  background: var(--bg-light);
+  color: var(--ink);
+  font-synthesis: none;
+}
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .animate-fade-in {
+    animation: fade-in 200ms ease-out backwards;
+  }
+  .animate-slide-up {
+    animation: slide-up 260ms ease-out backwards;
+  }
+  .hover-lift {
+    transition: translate 180ms ease-out;
+  }
+  @media (hover: hover) {
+    .hover-lift:hover {
+      translate: 0 -2px;
+    }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *:before,
+  *:after {
+    transition: none !important;
+    animation: none !important;
+  }
+}

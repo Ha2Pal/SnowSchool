@@ -1,0 +1,379 @@
+.hero-rotator {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 1px 0 25px;
+  max-width: 100%;
+  min-height: 38px;
+}
+@media (min-width: 731px) {
+  .snow-hero > .school-photo {
+    left: 29%;
+    mask-image: linear-gradient(to right, transparent, #000 25%);
+  }
+}
+.rotator-link {
+  font-size: clamp(0.95rem, 1.45vw, 1.4rem);
+  font-weight: 550;
+  line-height: 1.4;
+  text-align: left;
+  overflow: hidden;
+  color: white;
+}
+.rotator-link span {
+  display: block;
+  animation: phrase-enter 0.5s cubic-bezier(0.2, 0.72, 0.24, 1) both;
+}
+.rotator-link svg {
+  display: inline;
+  vertical-align: middle;
+  color: var(--accent-yellow);
+}
+.rotator-controls {
+  display: flex;
+  border: 1px solid #ffffff46;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+.rotator-controls button {
+  display: grid;
+  place-items: center;
+  color: white;
+  width: 27px;
+  height: 28px;
+}
+.rotator-controls button:hover {
+  background: #ffffff26;
+}
+@keyframes phrase-enter {
+  from {
+    opacity: 0;
+    transform: translateY(60%);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.ribbon {
+  overflow: hidden;
+  background: #eceded;
+  border-block: 1px solid #cfd2d2;
+  color: #262d30;
+}
+.ribbon-track {
+  display: flex;
+  width: max-content;
+  animation: ribbon 52s linear infinite;
+}
+.ribbon-track span {
+  flex: none;
+  white-space: pre;
+  padding: 10px 0;
+  font: 700 0.67rem/1.4 var(--mono);
+  letter-spacing: 0.11em;
+}
+.ribbon:hover .ribbon-track {
+  animation-play-state: paused;
+}
+@keyframes ribbon {
+  to {
+    transform: translateX(-25%);
+  }
+}
+.lesson-shot .school-photo {
+  aspect-ratio: 1.13;
+}
+.lesson-copy {
+  gap: 10px;
+}
+.lesson-copy > div {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--muted);
+  line-height: 1.45;
+}
+.lesson-copy svg {
+  flex: none;
+  color: var(--ink);
+}
+.level-badge {
+  width: max-content;
+  white-space: nowrap;
+  font-size: 0.64rem;
+  padding: 4px 8px;
+}
+.lesson-prices {
+  margin: 14px 0 22px;
+}
+.lesson-prices > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  border-bottom: 1px solid #d9dfdf;
+  padding: 7px 0;
+  font-size: 0.83rem;
+}
+.lesson-prices dd {
+  font-weight: 700;
+  text-align: right;
+}
+.rates th,
+.rates td {
+  padding-block: 9px;
+}
+.night {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 16% 72%, rgb(34 211 238 / 10%), transparent 53%),
+    radial-gradient(ellipse at 92% 10%, rgb(255 230 0 / 8%), transparent 48%),
+    var(--bg-dark);
+}
+.showroom-snow {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
+}
+.slope-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  list-style: none;
+  padding: 0;
+  margin: 24px 0 clamp(40px, 5vw, 72px);
+}
+.slope-steps li {
+  display: flex;
+  align-items: stretch;
+  border: 1px solid #33383b;
+  background: var(--card-dark);
+  border-radius: 4px;
+  overflow: hidden;
+}
+.slope-steps .school-photo {
+  width: 32%;
+  min-height: 88px;
+  flex: none;
+}
+.slope-steps h3 {
+  align-self: center;
+  margin: 0;
+  padding: 14px;
+  font-size: clamp(0.93rem, 1.25vw, 1.23rem);
+  line-height: 1.28;
+  letter-spacing: -0.02em;
+}
+.slope-steps h3 span {
+  display: block;
+  font: 600 0.71rem var(--mono);
+  color: var(--accent-cyan);
+  margin-bottom: 7px;
+}
+.mountain-guide .stage-frame {
+  aspect-ratio: 1.38;
+}
+.altitude-label {
+  position: absolute;
+  transform: translate(-50%, -100%);
+  background: #111a20df;
+  border: 1px solid #d3dfe86b;
+  border-radius: 3px;
+  padding: 4px 6px;
+  color: white;
+  white-space: nowrap;
+  text-align: left;
+  line-height: 1.1;
+  box-shadow: 0 2px 6px #0003;
+}
+.altitude-label:after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  width: 1px;
+  height: 9px;
+  background: #e4eff4;
+}
+.altitude-label[aria-pressed='true'] {
+  border-color: var(--accent-cyan);
+  z-index: 1;
+}
+.altitude-label span {
+  display: block;
+  font: 600 0.58rem/1.2 var(--body);
+  color: #d6e2e6;
+}
+.altitude-label b {
+  font: 700 0.64rem/1.2 var(--mono);
+}
+.resort-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2.2fr) minmax(235px, 1fr);
+  align-items: center;
+  gap: clamp(18px, 3vw, 48px);
+}
+.mountain-guide > h2 {
+  margin: 0 0 20px;
+}
+.mountain-guide .stage-frame {
+  aspect-ratio: 1.8;
+}
+.mountain-guide .zone-select {
+  display: grid;
+  gap: 8px;
+}
+.mountain-guide select {
+  width: 100%;
+  max-width: 100%;
+}
+.mountain-guide .text-action {
+  color: #0b0b0d;
+  border: none;
+  background: var(--accent-yellow);
+  border-radius: 4px;
+  padding: 12px 15px;
+}
+.mountain-guide .text-action:hover {
+  background: #f5dc00;
+}
+@media (max-width: 760px) {
+  .resort-layout {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+}
+.exhibit {
+  position: relative;
+  margin: 17px 0 12px;
+  background: radial-gradient(ellipse at 48% 45%, #283138, #111417 73%);
+  border: 1px solid #34383c;
+  border-radius: 4px;
+  overflow: hidden;
+}
+.stage-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1.68;
+}
+.webgl-stage {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+.webgl-stage canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  cursor: grab;
+  touch-action: none;
+}
+.webgl-stage canvas:active {
+  cursor: grabbing;
+}
+.webgl-stage > p {
+  padding: 16px;
+  text-align: center;
+  color: #c2d0d2;
+}
+.exhibit-caption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 0 13px;
+  padding: 8px 0 10px;
+  border-top: 1px solid #ffffff19;
+  color: #bac5c8;
+  font: 600 0.65rem/1.4 var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.exhibit-caption strong {
+  color: var(--accent-cyan);
+  font-weight: 600;
+}
+@media (max-width: 730px) {
+  .hero-rotator {
+    width: 100%;
+    min-height: 47px;
+    margin-bottom: 20px;
+  }
+  .rotator-link {
+    max-width: 30ch;
+  }
+  .rotator-controls {
+    margin-left: auto;
+  }
+  .slope-steps {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .slope-steps .school-photo {
+    width: 24%;
+    min-height: 64px;
+  }
+  .slope-steps h3 {
+    padding: 8px 14px;
+  }
+  .mountain-guide .stage-frame {
+    aspect-ratio: 1.2;
+  }
+  .stage-frame {
+    aspect-ratio: 1.5;
+  }
+  .ribbon-track span {
+    font-size: 0.59rem;
+  }
+  .rates th,
+  .rates td {
+    padding-block: 8px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ribbon-track,
+  .rotator-link span {
+    animation: none;
+  }
+  .ribbon {
+    overflow-x: auto;
+  }
+  .ribbon-track span[aria-hidden='true'] {
+    display: none;
+  }
+}
+#prices,
+.lower-faq,
+.end {
+  background: var(--bg-dark);
+  color: #f5f5f7;
+  border-top: 1px solid #29292e;
+}
+#prices .subtle,
+#prices .fine,
+#prices .rates thead th,
+#prices .rates small,
+.lower-faq .faqs p {
+  color: #b5b5bd;
+}
+#prices .rates th,
+#prices .rates td,
+.lower-faq .faqs details {
+  border-color: #333338;
+}
+#prices .rates b {
+  color: var(--accent-yellow);
+}
+.end .brandmark {
+  color: white;
+}
+.end .journal-menu button {
+  color: var(--ink);
+}
