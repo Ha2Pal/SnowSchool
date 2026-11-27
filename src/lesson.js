@@ -24,6 +24,7 @@ export function directionLesson(direction) {
 }
 export function quote(lesson) {
   const { price } = chosenTariff(lesson)
-  if (typeof price !== 'number' || lesson.count > 5) return 'Цена по запросу'
+  if (typeof price !== 'number') return 'Уточняется при записи'
+  if (lesson.count > 5) return 'Стоимость согласуется при записи'
   return money(lesson.mode === 'group' ? price * (lesson.count || 1) : price)
 }

@@ -145,7 +145,6 @@ export const RESORTS_ELEVATION = [
 ]
 export const resorts = RESORTS_ELEVATION
 
-const onRequest = 'По запросу'
 export const TARIFFS = [
   {
     id: 'p90',
@@ -200,16 +199,16 @@ export const TARIFFS = [
     mode: 'kids',
     title: 'Детская тренировка (от 5 лет)',
     duration: '1,5 часа',
-    price: onRequest,
-    unit: null,
+    price: 45000,
+    unit: 'за урок',
   },
   {
     id: 'guide',
     mode: 'freeride',
     title: 'Внетрассовое катание с гидом',
     duration: 'Полный день',
-    price: onRequest,
-    unit: null,
+    price: 240000,
+    unit: 'за день',
   },
 ]
 
@@ -223,7 +222,7 @@ export const tariffs = {
   ),
   group: [byId.g120],
   kidPrivate: [byId.k90],
-  kidGroup: [{ ...byId.k90, id: 'kg90' }],
+  kidGroup: [{ ...byId.k90, id: 'kg90', unit: 'с человека' }],
   freeride: [byId.guide],
 }
 
@@ -402,7 +401,7 @@ export const modes = {
 }
 const tenge = new Intl.NumberFormat('ru-RU')
 export const money = (price) =>
-  typeof price === 'number' ? tenge.format(price) + ' ₸' : onRequest
+  typeof price === 'number' ? tenge.format(price) + ' ₸' : 'Уточняется при записи'
 export function optionsFor({ mode, kid }) {
   if (mode === 'freeride') return tariffs.freeride
   if (kid) return mode === 'group' ? tariffs.kidGroup : tariffs.kidPrivate
