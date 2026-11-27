@@ -122,7 +122,7 @@ small {
 }
 .action {
   background: var(--accent-yellow);
-  color: var(--ink);
+  color: #0b0b0d;
   padding: 14px 21px;
   gap: 20px;
   border: 1px solid transparent;
@@ -145,7 +145,7 @@ small {
   padding: 0 0 3px;
 }
 .text-action:hover {
-  color: #08768a;
+  color: var(--accent-cyan);
 }
 .text-action svg,
 .action svg {
@@ -160,7 +160,7 @@ small {
   top: 0;
   z-index: 12;
   background: var(--bg-light);
-  border-bottom: 1px solid #e2e2e5;
+  border-bottom: 1px solid #2a2a2e;
 }
 .mast-row {
   height: 70px;
@@ -211,7 +211,7 @@ small {
   position: relative;
   overflow: hidden;
   margin: 0;
-  background: #d7dcdf;
+  background: #202224;
 }
 .school-photo img {
   position: absolute;
@@ -228,11 +228,11 @@ small {
   justify-content: center;
   gap: 10px;
   padding: 20px;
-  color: #26373b;
+  color: #e4e4e7;
   background: repeating-linear-gradient(
     150deg,
-    #e6e9e8 0 13px,
-    #dce2e1 14px 15px
+    #202224 0 13px,
+    #292b2e 14px 15px
   );
   font: 700 0.78rem var(--mono);
 }
@@ -327,8 +327,8 @@ small {
 .compare-card {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 32%;
-  border: 1px solid #dcdde0;
-  background: white;
+  border: 1px solid #2a2a2e;
+  background: var(--card-dark);
   overflow: hidden;
   border-radius: 5px;
 }
@@ -390,7 +390,7 @@ small {
 .pills button {
   background: var(--bg-surface);
   color: var(--ink);
-  border: 1px solid #dddde0;
+  border: 1px solid #38383f;
   border-radius: 99px;
   font-size: 0.77rem;
   font-weight: 700;
@@ -403,7 +403,7 @@ small {
 .pills button[aria-pressed='true'] {
   background: var(--accent-cyan);
   border-color: var(--accent-cyan);
-  color: var(--ink);
+  color: #0b0b0d;
 }
 .catalog-grid {
   display: grid;
@@ -412,7 +412,7 @@ small {
 }
 .lesson-card,
 .team-card {
-  border: 1px solid #dddde0;
+  border: 1px solid #2a2a2e;
   background: var(--bg-light);
   overflow: hidden;
   border-radius: 5px;
@@ -472,8 +472,8 @@ small {
 .quiz-box,
 .recommend {
   padding: clamp(20px, 2.7vw, 42px);
-  border: 1px solid #dddde0;
-  background: white;
+  border: 1px solid #2a2a2e;
+  background: var(--card-dark);
   border-radius: 5px;
 }
 .quiz-box {
@@ -484,7 +484,7 @@ small {
   display: flex;
   list-style: none;
   padding: 0;
-  border-bottom: 1px solid #dddde0;
+  border-bottom: 1px solid #333338;
   gap: 16px;
   padding-bottom: 17px;
 }
@@ -499,7 +499,7 @@ small {
 .step-track span {
   width: 23px;
   height: 23px;
-  border: 1px solid #bbbcc1;
+  border: 1px solid #56565e;
   border-radius: 50%;
   display: grid;
   place-items: center;
@@ -535,8 +535,8 @@ small {
   margin-left: auto;
 }
 .recommend {
-  background: #eef7f8;
-  border-color: #ccdedf;
+  background: #111a20;
+  border-color: #26343a;
   display: flex;
   align-items: flex-start;
   flex-direction: column;
@@ -598,8 +598,9 @@ small {
   position: absolute;
   bottom: 13px;
   left: 13px;
-  background: white;
-  color: #101214;
+  background: var(--card-dark);
+  color: var(--ink);
+  border: 1px solid #3a3a40;
   width: 37px;
   height: 37px;
   border-radius: 50%;
@@ -762,7 +763,7 @@ small {
   padding: 20px;
 }
 .team-card small {
-  color: #086478;
+  color: var(--accent-cyan);
 }
 .team-card .text-action {
   margin-top: auto;
@@ -775,7 +776,7 @@ small {
 }
 .rates th,
 .rates td {
-  border-bottom: 1px solid #d6d6db;
+  border-bottom: 1px solid #333338;
   padding: 13px 6px;
 }
 .rates thead th {
@@ -802,10 +803,10 @@ small {
   margin-top: 15px;
 }
 .faqs details {
-  border-top: 1px solid #dcdcdf;
+  border-top: 1px solid #333338;
 }
 .faqs details:last-child {
-  border-bottom: 1px solid #dcdcdf;
+  border-bottom: 1px solid #333338;
 }
 .faqs summary {
   display: flex;
@@ -828,7 +829,7 @@ small {
   padding: 0 20px 17px 0;
 }
 .end {
-  border-top: 1px solid #dddde0;
+  border-top: 1px solid #29292e;
 }
 .footer-row {
   padding-block: 30px;
@@ -855,7 +856,7 @@ small {
   max-height: 90dvh;
   overflow: auto;
   color: var(--ink);
-  background: var(--bg-light);
+  background: var(--card-dark);
   border: 0;
   padding: 0;
   border-radius: 8px;
@@ -878,8 +879,8 @@ small {
   z-index: 1;
   right: 10px;
   top: 10px;
-  border: 1px solid #d9d9df;
-  background: white;
+  border: 1px solid #3a3a40;
+  background: var(--bg-surface);
   color: var(--ink);
   border-radius: 50%;
   width: 33px;
@@ -904,7 +905,7 @@ small {
 }
 .details-list > div {
   padding: 9px 0;
-  border-bottom: 1px solid #eee;
+  border-bottom: 1px solid #333338;
 }
 .details-list dt {
   font-size: 0.84rem;
@@ -920,7 +921,7 @@ small {
 .sheet .dialog-pad > small {
   display: block;
   margin-bottom: 8px;
-  color: #086477;
+  color: var(--accent-cyan);
 }
 .booking {
   display: grid;
@@ -942,9 +943,9 @@ small {
 .booking select,
 .count-input input {
   width: 100%;
-  border: 1px solid #c7c9cd;
+  border: 1px solid #3a3a40;
   border-radius: 4px;
-  background: white;
+  background: #09090b;
   color: var(--ink);
   padding: 10px;
 }
@@ -963,8 +964,9 @@ small {
   font-size: 1.1rem;
 }
 .action.outline {
-  background: white;
-  border-color: #bcbcc0;
+  background: var(--bg-surface);
+  color: var(--ink);
+  border-color: #3a3a40;
 }
 .action.outline:hover {
   background: var(--bg-surface);
@@ -988,8 +990,9 @@ summary::-webkit-details-marker {
   bottom: 100%;
   right: 0;
   padding: 10px 14px;
-  border: 1px solid #ccc;
-  background: white;
+  border: 1px solid #3a3a40;
+  background: var(--card-dark);
+  color: var(--ink);
   white-space: nowrap;
   font-size: 0.85rem;
 }
@@ -1003,7 +1006,7 @@ summary::-webkit-details-marker {
 }
 .receipts li {
   padding: 14px 0;
-  border-top: 1px solid #ddd;
+  border-top: 1px solid #333338;
   font-size: 0.86rem;
 }
 .receipts li > div {
@@ -1023,7 +1026,7 @@ summary::-webkit-details-marker {
     left: 0;
     flex-direction: column;
     align-items: stretch;
-    background: white;
+    background: var(--bg-light);
     padding: 16px 5%;
     gap: 0;
     box-shadow: 0 10px 18px #0001;
@@ -1205,8 +1208,8 @@ summary::-webkit-details-marker {
     right: 0;
     left: 0;
     padding: 8px 5% max(8px, env(safe-area-inset-bottom));
-    background: #fffffff2;
-    border-top: 1px solid #ddd;
+    background: #09090bf2;
+    border-top: 1px solid #29292e;
   }
   .bottom-action .action {
     width: 100%;

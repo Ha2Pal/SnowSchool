@@ -8,15 +8,15 @@
   --color-carbon: #09090b;
 }
 :root {
-  --bg-light: #ffffff;
-  --bg-surface: #f5f5f7;
-  --bg-dark: #0b0b0d;
+  --bg-light: #09090b;
+  --bg-surface: #111114;
+  --bg-dark: #09090b;
   --card-dark: #141418;
   --accent-yellow: #ffe600;
   --accent-cyan: #22d3ee;
-  --ink: #0b0b0d;
-  --muted: #52525b;
-  color-scheme: light;
+  --ink: #f4f4f5;
+  --muted: #a1a1aa;
+  color-scheme: dark;
   --bg: #09090b;
   --card: #121215;
   --line: #2a2a2e;

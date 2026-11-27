@@ -57,9 +57,9 @@
 }
 .ribbon {
   overflow: hidden;
-  background: #eceded;
-  border-block: 1px solid #cfd2d2;
-  color: #262d30;
+  background: #111114;
+  border-block: 1px solid #29292e;
+  color: #d4d4d8;
 }
 .ribbon-track {
   display: flex;
@@ -111,7 +111,7 @@
   align-items: baseline;
   justify-content: space-between;
   gap: 12px;
-  border-bottom: 1px solid #d9dfdf;
+  border-bottom: 1px solid #333338;
   padding: 7px 0;
   font-size: 0.83rem;
 }
